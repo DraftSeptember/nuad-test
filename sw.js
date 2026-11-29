@@ -12,9 +12,9 @@
  * Messages from the page: { type: 'WARM' } caches the 3D data in the background and answers
  * { type: 'OFFLINE_READY', fresh } when done; { type: 'SKIP_WAITING' } activates a waiting update.
  */
-const VERSION = "0b9298c9dfed";
+const VERSION = "f7ac4f3100b3";
 const DATA_VERSION = "ec2e5f5c9cd8";
-const PRECACHE = ["","assets/index-B8OZI8IP.css","assets/Explore-DAWbXNN-.css","assets/LogPanel-SgBKQsyA.css","assets/LearnPanel-B0Nj2c10.css","assets/react-CN0hfnDr.js","assets/three-UBZdpALH.js","assets/meshopt-BZim_zmU.js","assets/index-BDMkklZk.js","assets/Explore-Ke2ku9bw.js","assets/Guide-BsHNc2ow.js","assets/safety-DvdLU8RZ.js","assets/QuickSearch-BK9vdu6R.js","assets/rollers-BXzx_ExJ.js","assets/TodayPanel-BicLP1-c.js","assets/LogPanel-CrirD5XH.js","assets/LearnPanel-XQm7zt8-.js","assets/localize-DQ8wlOHd.js","assets/injuries-Bj6j0chQ.js","assets/FeedbackPanel-D7CgY3Ig.js","assets/th-Duh066RT.js","manifest.webmanifest","icons/icon.svg","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png"];
+const PRECACHE = ["","assets/index-C3Rf20gQ.css","assets/Explore-DAWbXNN-.css","assets/LogPanel-SgBKQsyA.css","assets/LearnPanel-B0Nj2c10.css","assets/react-CN0hfnDr.js","assets/three-UBZdpALH.js","assets/meshopt-BZim_zmU.js","assets/index-BIcxS2VP.js","assets/Explore-z2z9gKVC.js","assets/Guide-PnRbc4Qo.js","assets/safety-D0x8eXAM.js","assets/QuickSearch-Ae8k6Gsz.js","assets/rollers-BXzx_ExJ.js","assets/TodayPanel-CYFQ2Tmw.js","assets/LogPanel-HXz3eK2q.js","assets/LearnPanel-BwJvwm3U.js","assets/localize-CnEDiEGG.js","assets/injuries-BRH1JoQR.js","assets/FeedbackPanel-CrIvgW9b.js","assets/th-Duh066RT.js","manifest.webmanifest","icons/icon.svg","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png"];
 // The 3D data the app needs to work offline.
 const DATA_WARM = ['anatomy/bp3d.json', 'anatomy/bp3d.meshopt.json', 'anatomy/bp3d.meshopt.bin', 'models/holds.glb'];
 
