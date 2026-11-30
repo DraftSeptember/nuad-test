@@ -12,9 +12,9 @@
  * Messages from the page: { type: 'WARM' } caches the 3D data in the background and answers
  * { type: 'OFFLINE_READY', fresh } when done; { type: 'SKIP_WAITING' } activates a waiting update.
  */
-const VERSION = "c4d154afb707";
+const VERSION = "e8061728d62a";
 const DATA_VERSION = "ec2e5f5c9cd8";
-const PRECACHE = ["","assets/thumbs-BsT6i99l.webp","assets/thumbs-DJjwVp3n.webp","assets/index-D8-IONlW.css","assets/Explore-DAWbXNN-.css","assets/LogPanel-SgBKQsyA.css","assets/LearnPanel-B0Nj2c10.css","assets/react-CN0hfnDr.js","assets/three-UBZdpALH.js","assets/meshopt-BZim_zmU.js","assets/index-CizGMLUX.js","assets/Explore-BvXJU5io.js","assets/Guide-CKV1Luq5.js","assets/safety-B9-7WjGs.js","assets/QuickSearch-C1eh9AWh.js","assets/rollers-BXzx_ExJ.js","assets/TodayPanel-CA6aeCHm.js","assets/LogPanel-Ib9r8Y54.js","assets/LearnPanel-DJBdYLCe.js","assets/localize-CPdeK_w5.js","assets/injuries-DB8tJkTA.js","assets/FeedbackPanel-CjKGzpZY.js","assets/th-Duh066RT.js","manifest.webmanifest","icons/icon.svg","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png"];
+const PRECACHE = ["","assets/thumbs-BsT6i99l.webp","assets/thumbs-DJjwVp3n.webp","assets/index-DvtEaSBH.css","assets/Explore-DAWbXNN-.css","assets/LogPanel-SgBKQsyA.css","assets/LearnPanel-B0Nj2c10.css","assets/react-CN0hfnDr.js","assets/three-UBZdpALH.js","assets/meshopt-BZim_zmU.js","assets/index-DWJGor-7.js","assets/Explore-DjELqrG5.js","assets/Guide-DSyT3CxV.js","assets/safety-XTSso7cN.js","assets/QuickSearch-DQplHaYb.js","assets/rollers-BXzx_ExJ.js","assets/TodayPanel-DiDEErTq.js","assets/LogPanel-D1Us6O--.js","assets/LearnPanel-ftG01JLb.js","assets/localize-C8YAgTwN.js","assets/injuries-B2f2nlbm.js","assets/FeedbackPanel-BGkmA4oC.js","assets/th-Duh066RT.js","manifest.webmanifest","icons/icon.svg","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png"];
 // The 3D data the app needs to work offline.
 const DATA_WARM = ['anatomy/bp3d.json', 'anatomy/bp3d.meshopt.json', 'anatomy/bp3d.meshopt.bin', 'models/holds.glb'];
 
