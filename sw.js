@@ -12,11 +12,11 @@
  * Messages from the page: { type: 'WARM' } caches the 3D data in the background and answers
  * { type: 'OFFLINE_READY', fresh } when done; { type: 'SKIP_WAITING' } activates a waiting update.
  */
-const VERSION = "ef6643464e1a";
-const DATA_VERSION = "ec2e5f5c9cd8";
-const PRECACHE = ["","assets/thumbs-BsT6i99l.webp","assets/thumbs-DJjwVp3n.webp","assets/index-BWCh432A.css","assets/Explore-DAWbXNN-.css","assets/LogPanel-SgBKQsyA.css","assets/LearnPanel-B0Nj2c10.css","assets/react-CN0hfnDr.js","assets/three-UBZdpALH.js","assets/meshopt-BZim_zmU.js","assets/index-BSVx-Pko.js","assets/Explore-Cs4ztsGa.js","assets/Guide-CkmF19GM.js","assets/safety-DNjtlN6b.js","assets/QuickSearch-BP1AxMQd.js","assets/rollers-BXzx_ExJ.js","assets/TodayPanel-D1J_GTvV.js","assets/LogPanel-CvbBv9R-.js","assets/LearnPanel-4ZEDUPzN.js","assets/localize-BxNx8BEi.js","assets/injuries-CUpJM_KV.js","assets/FeedbackPanel-sSeid-E4.js","assets/th-C22goGIu.js","manifest.webmanifest","icons/icon.svg","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png"];
+const VERSION = "6d5a25f67c21";
+const DATA_VERSION = "48df47e2bd80";
+const PRECACHE = ["","assets/thumbs-BsT6i99l.webp","assets/thumbs-DJjwVp3n.webp","assets/index-D_MvFfOP.css","assets/Explore-DAWbXNN-.css","assets/LogPanel-SgBKQsyA.css","assets/LearnPanel-B0Nj2c10.css","assets/react-CN0hfnDr.js","assets/three-iBW_Mj0P.js","assets/meshopt-BZim_zmU.js","assets/index-DWTtYn6P.js","assets/Explore-w8t40NBK.js","assets/Guide-Dh3z8YWa.js","assets/safety-36snt9Vb.js","assets/QuickSearch-DODPiFkM.js","assets/rollers-BXzx_ExJ.js","assets/TodayPanel-C9pW32Dz.js","assets/LogPanel-CqMLVIXv.js","assets/LearnPanel-Bq6q0C47.js","assets/localize-B4PWIg4v.js","assets/injuries-DDjxmXD8.js","assets/FeedbackPanel-DmIc_GW6.js","assets/th-54s0Z1OK.js","manifest.webmanifest","icons/icon.svg","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png"];
 // The 3D data the app needs to work offline.
-const DATA_WARM = ['anatomy/bp3d.json', 'anatomy/bp3d.meshopt.json', 'anatomy/bp3d.meshopt.bin', 'models/holds.glb'];
+const DATA_WARM = ['anatomy/bp3d.json', 'anatomy/bp3d.meshopt.json', 'anatomy/bp3d.meshopt.bin', 'models/holds.glb', 'models/holds-lite.glb'];
 
 const BASE = new URL('./', self.registration.scope).href; // respects Vite's BASE_URL (sw.js lives at the base)
 const SHELL = `nuad-shell-${VERSION}`;
