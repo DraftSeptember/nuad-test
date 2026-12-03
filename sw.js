@@ -12,9 +12,9 @@
  * Messages from the page: { type: 'WARM' } caches the 3D data in the background and answers
  * { type: 'OFFLINE_READY', fresh } when done; { type: 'SKIP_WAITING' } activates a waiting update.
  */
-const VERSION = "15138e4bcf93";
+const VERSION = "a3690135c9da";
 const DATA_VERSION = "48df47e2bd80";
-const PRECACHE = ["","assets/thumbs-BsT6i99l.webp","assets/thumbs-DJjwVp3n.webp","assets/index-D_MvFfOP.css","assets/Explore-DAWbXNN-.css","assets/LogPanel-SgBKQsyA.css","assets/LearnPanel-B0Nj2c10.css","assets/react-CN0hfnDr.js","assets/three-yZN-aY35.js","assets/meshopt-BZim_zmU.js","assets/index-CcUT4O9G.js","assets/Explore-OA8WgxKH.js","assets/Guide-LIf8GPjE.js","assets/safety-DMCa01Sn.js","assets/QuickSearch-D4D_S2DI.js","assets/rollers-BXzx_ExJ.js","assets/TodayPanel-DvOmDBfc.js","assets/LogPanel-BFSOd4Er.js","assets/LearnPanel-BxTb7OGE.js","assets/localize-C1zOOg0D.js","assets/injuries-B-QN5-Ol.js","assets/FeedbackPanel-M9ORudac.js","assets/th-DhHGZheo.js","manifest.webmanifest","icons/icon.svg","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png"];
+const PRECACHE = ["","assets/thumbs-BsT6i99l.webp","assets/thumbs-DJjwVp3n.webp","assets/index-1dIVO6VG.css","assets/Explore-C3xYuVFw.css","assets/LogPanel-SgBKQsyA.css","assets/LearnPanel-B0Nj2c10.css","assets/react-CN0hfnDr.js","assets/three-yZN-aY35.js","assets/meshopt-BZim_zmU.js","assets/index-bm3jUBCZ.js","assets/Explore-ChX1GXo3.js","assets/Guide-ZWxF2w7P.js","assets/safety-CkPPr79P.js","assets/QuickSearch-CegRtJEf.js","assets/rollers-BXzx_ExJ.js","assets/TodayPanel-CPgDnvjK.js","assets/LogPanel-B9km0hOl.js","assets/LearnPanel-D5PCAX5p.js","assets/localize-Dvh5rBq_.js","assets/injuries-DYD7WRt4.js","assets/FeedbackPanel-BI2oAxkL.js","assets/th-DhHGZheo.js","manifest.webmanifest","icons/icon.svg","icons/icon-192.png","icons/icon-512.png","icons/apple-touch-icon.png"];
 // The 3D data the app needs to work offline.
 const DATA_WARM = ['anatomy/bp3d.json', 'anatomy/bp3d.meshopt.json', 'anatomy/bp3d.meshopt.bin', 'models/holds.glb', 'models/holds-lite.glb'];
 
